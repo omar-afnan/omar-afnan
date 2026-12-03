@@ -1,35 +1,124 @@
-Hi, I’m Omar 👋  
-Frontend Developer & Software Engineering Student  
+```html
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Syed Muhammad Omar Afnan</h1>
 
-I build responsive web applications using React, JavaScript, and modern UI frameworks.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-🔹 Featured Projects:
-- WorkSnap (VS Code Extension)  Workspace management tool to quickly switch between development environments  
-- NexaServev2 (researchPaper)  AI-powered IT support platform (https://ijasit.org/index.php/home/article/view/42)
-- Multi-tenant E-commerce Platform (Private  available on request)
-- Order Management System (Private  available on request)
+## 📌 About Me
 
+- 🎓 Software Engineering graduate from the University of Stirling.
+- 🌐 Currently developing my networking skills through Cisco CCNA studies and hands-on Packet Tracer labs.
+- 🖥️ Interested in IT Support, Network Administration, troubleshooting and Cloud technologies.
+- 🔧 I enjoy learning by building practical projects and solving technical problems.
+- 📍 Based in Pakistan.
 
+## 🚀 Featured Projects
 
-🔹 Tech Stack:
-React, JavaScript, TypeScript, Node.js, Tailwind CSS, Tailwind CSS, REST APIs  
+### 🌐 Cisco Networking Labs
+Hands-on Cisco Packet Tracer labs covering:
+- VLANs and trunking
+- Inter-VLAN routing
+- IPv4 subnetting
+- Static routing
+- Enterprise network and WAN configuration
 
-🔹 Portfolio:
-https://personal-profolio-git-main-omar-afnans-projects.vercel.app/
+🔗 [View Networking Labs](https://github.com/omar-afnan/Cisco-Networking-Labs)
 
+### 🧩 Workspace Jumper
+A VS Code extension that makes switching between workspaces easier.
 
+🔗 [View on GitHub](https://github.com/omar-afnan)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=omar-afnan&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=omar-afnan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=omar-afnan&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### 🤖 NexaServe
+An AI-powered IT support platform developed as my final-year university project, combining a support system with an AI chatbot.
 
+## 📊 GitHub Stats & Trophies
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=omar-afnan&theme=nightowl&hide_border=true&cache_seconds=86400" alt="omar-afnan's GitHub Streak" />
+</p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=omar-afnan&theme=github-dark&mode=dark" alt="Syed Muhammad Omar Afnan's GitHub Stats" />
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=omar-afnan&icon=9&color=2)](https://visitcount.itsvg.in)
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=omar-afnan&theme=github-dark&mode=dark" alt="omar-afnan's Activity Graph" />
+</p>
 
+## 🛠️ Languages & Tools
 
+> ## Programming Languages
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" />
+</p>
+
+> ## Networking
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
+</p>
+
+<p align="center">
+  Cisco Packet Tracer · VLANs · Routing · Switching · IPv4 Subnetting
+</p>
+
+> ## Frontend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
+</p>
+
+> ## Backend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" />
+</p>
+
+> ## Databases
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" />
+</p>
+
+> ## Cloud & Infrastructure
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="48" height="48" />
+</p>
+
+> ## Tools
+
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" width="48" height="48" />
+</p>
+
+## 🔗 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  </a>
+  <a href="mailto:YOUR-EMAIL-ADDRESS">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" />
+  </a>
+</p>
+
+<div align="center">
+</div>
+
+<p align="center"><sub>Syed Muhammad Omar Afnan</sub></p>
+
+<p align="center"><sub>Generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+```
